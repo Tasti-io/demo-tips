@@ -1,0 +1,265 @@
+{
+  "asOf": "2026-10-06T12:00:00Z",
+  "note": "Produced by v1 (lib/pool.js at 058e51b). v2 must pay everyone the same, to the cent.",
+  "undecided": {
+    "totals": {
+      "tipsCents": 1545622,
+      "distributedCents": 1267543,
+      "heldCents": 278079,
+      "people": 41,
+      "openExceptions": 5,
+      "approved": 0
+    },
+    "sites": [
+      {
+        "site": "harbour",
+        "tipsCents": 779226,
+        "heldCents": 216666,
+        "fingerprint": "3770f782f5b6",
+        "people": [
+          ["E104", 66522, 2146],
+          ["E103", 57024, 1586],
+          ["E116", 49632, 2049],
+          ["E105", 40437, 1883],
+          ["E109", 37090, 922],
+          ["E112", 35806, 1960],
+          ["E110", 32657, 1686],
+          ["E106", 30542, 1452],
+          ["E107", 29786, 1163],
+          ["E102", 28921, 1272],
+          ["E113", 28832, 1582],
+          ["E114", 23412, 2503],
+          ["E111", 17215, 1361],
+          ["E108", 17088, 670],
+          ["E117", 15654, 1328],
+          ["E120", 14438, 2023],
+          ["E115", 12909, 1499],
+          ["E119", 12458, 1613],
+          ["E118", 12137, 2089]
+        ]
+      },
+      {
+        "site": "lonsdale",
+        "tipsCents": 271212,
+        "heldCents": 20462,
+        "fingerprint": "d961a90b98b0",
+        "people": [
+          ["E205", 50313, 1877],
+          ["E204", 43303, 1685],
+          ["E206", 37776, 1837],
+          ["E203", 28642, 1945],
+          ["E202", 28029, 1560],
+          ["E207", 27702, 1782],
+          ["E209", 19193, 2028],
+          ["E208", 15792, 1734]
+        ]
+      },
+      {
+        "site": "oakridge",
+        "tipsCents": 181166,
+        "heldCents": 27340,
+        "fingerprint": "e2313466b073",
+        "people": [
+          ["E301", 39642, 1825],
+          ["E304", 35499, 1563],
+          ["E303", 34521, 2156],
+          ["E302", 22706, 1689],
+          ["E305", 21458, 1693]
+        ]
+      },
+      {
+        "site": "langley",
+        "tipsCents": 314018,
+        "heldCents": 13611,
+        "fingerprint": "955cd22ddbae",
+        "people": [
+          ["E402", 61978, 2123],
+          ["E404", 53541, 2217],
+          ["E405", 52642, 2095],
+          ["E403", 47731, 1516],
+          ["E408", 22732, 2298],
+          ["E406", 20087, 896],
+          ["E409", 15488, 1903],
+          ["E407", 15265, 1230],
+          ["E410", 10943, 2052]
+        ]
+      }
+    ]
+  },
+  "suggested": {
+    "totals": {
+      "tipsCents": 1545622,
+      "distributedCents": 1545622,
+      "heldCents": 0,
+      "people": 41,
+      "openExceptions": 0,
+      "approved": 0
+    },
+    "sites": [
+      {
+        "site": "harbour",
+        "tipsCents": 779226,
+        "heldCents": 0,
+        "fingerprint": "7964f05f48cd",
+        "people": [
+          ["E104", 68518, 2216],
+          ["E103", 67517, 2060],
+          ["E105", 56618, 2358],
+          ["E106", 56104, 2361],
+          ["E107", 55136, 2064],
+          ["E102", 54462, 2180],
+          ["E116", 51290, 2112],
+          ["E109", 46532, 1362],
+          ["E108", 42070, 1557],
+          ["E110", 38685, 2138],
+          ["E117", 38176, 2238],
+          ["E113", 36558, 2032],
+          ["E112", 35806, 1960],
+          ["E115", 35278, 2402],
+          ["E111", 26413, 1815],
+          ["E114", 24103, 2535],
+          ["E119", 18591, 2100],
+          ["E120", 15232, 2086],
+          ["E118", 12137, 2089]
+        ]
+      },
+      {
+        "site": "lonsdale",
+        "tipsCents": 271212,
+        "heldCents": 0,
+        "fingerprint": "5f43b9bda3f0",
+        "people": [
+          ["E205", 52827, 2053],
+          ["E204", 48019, 2015],
+          ["E206", 40262, 2011],
+          ["E202", 33659, 1954],
+          ["E207", 31427, 2230],
+          ["E203", 28642, 1945],
+          ["E209", 20584, 2267],
+          ["E208", 15792, 1734]
+        ]
+      },
+      {
+        "site": "oakridge",
+        "tipsCents": 181166,
+        "heldCents": 0,
+        "fingerprint": "cbe6a46e2b43",
+        "people": [
+          ["E301", 44480, 1825],
+          ["E304", 39673, 1948],
+          ["E303", 34521, 2156],
+          ["E305", 28293, 2108],
+          ["E302", 26999, 2085],
+          ["E204", 7200, 331]
+        ]
+      },
+      {
+        "site": "langley",
+        "tipsCents": 314018,
+        "heldCents": 0,
+        "fingerprint": "c8670ff4078f",
+        "people": [
+          ["E402", 61978, 2123],
+          ["E403", 56575, 1730],
+          ["E404", 54905, 2250],
+          ["E405", 52642, 2095],
+          ["E408", 23044, 2323],
+          ["E406", 20087, 896],
+          ["E409", 18046, 2108],
+          ["E407", 15265, 1230],
+          ["E410", 11476, 2113]
+        ]
+      }
+    ]
+  },
+  "dayKitchen30Managers": {
+    "totals": {
+      "tipsCents": 1545622,
+      "distributedCents": 1545622,
+      "heldCents": 0,
+      "people": 44,
+      "openExceptions": 0,
+      "approved": 0
+    },
+    "sites": [
+      {
+        "site": "harbour",
+        "tipsCents": 779226,
+        "heldCents": 0,
+        "fingerprint": "689918e62650",
+        "people": [
+          ["E116", 61595, 2112],
+          ["E104", 60977, 2216],
+          ["E103", 58779, 2060],
+          ["E105", 50345, 2358],
+          ["E106", 50229, 2361],
+          ["E101", 47669, 2602],
+          ["E102", 45928, 2180],
+          ["E107", 44840, 2064],
+          ["E115", 41127, 2402],
+          ["E117", 39119, 2238],
+          ["E114", 36493, 2535],
+          ["E110", 35550, 2138],
+          ["E108", 34855, 1557],
+          ["E109", 34350, 1362],
+          ["E113", 29827, 2032],
+          ["E112", 28666, 1960],
+          ["E111", 23444, 1815],
+          ["E118", 20045, 2089],
+          ["E119", 17830, 2100],
+          ["E120", 17558, 2086]
+        ]
+      },
+      {
+        "site": "lonsdale",
+        "tipsCents": 271212,
+        "heldCents": 0,
+        "fingerprint": "688969b72ebe",
+        "people": [
+          ["E202", 38028, 1954],
+          ["E207", 36734, 2230],
+          ["E205", 33711, 2053],
+          ["E204", 33062, 2015],
+          ["E203", 30914, 1945],
+          ["E201", 30462, 2593],
+          ["E208", 25100, 1734],
+          ["E206", 23672, 2011],
+          ["E209", 19529, 2267]
+        ]
+      },
+      {
+        "site": "oakridge",
+        "tipsCents": 181166,
+        "heldCents": 0,
+        "fingerprint": "de5f4ccbb169",
+        "people": [
+          ["E304", 47568, 1948],
+          ["E305", 36253, 2108],
+          ["E303", 33538, 2156],
+          ["E302", 30441, 2085],
+          ["E301", 29013, 1825],
+          ["E204", 4353, 331]
+        ]
+      },
+      {
+        "site": "langley",
+        "tipsCents": 314018,
+        "heldCents": 0,
+        "fingerprint": "dd1b238cb8e7",
+        "people": [
+          ["E404", 47847, 2250],
+          ["E401", 47048, 2648],
+          ["E402", 45809, 2123],
+          ["E405", 42961, 2095],
+          ["E403", 32981, 1730],
+          ["E408", 24739, 2323],
+          ["E409", 22631, 2108],
+          ["E406", 17301, 896],
+          ["E407", 16991, 1230],
+          ["E410", 15710, 2113]
+        ]
+      }
+    ]
+  },
+  "payrollCsv": "employee_id,name,location,earnings_code,amount,hours,period_start,period_end\nE104,Theo Nguyen,Harbour Street,TIPS-NV,685.18,36.93,2026-09-28,2026-10-04\nE103,Priya Sandhu,Harbour Street,TIPS-NV,675.17,34.33,2026-09-28,2026-10-04\nE105,Grace Kim,Harbour Street,TIPS-NV,566.18,39.30,2026-09-28,2026-10-04\nE106,Luca Bianchi,Harbour Street,TIPS-NV,561.04,39.35,2026-09-28,2026-10-04\nE107,Hana Sato,Harbour Street,TIPS-NV,551.36,34.40,2026-09-28,2026-10-04\nE102,Maya Rossi,Harbour Street,TIPS-NV,544.62,36.33,2026-09-28,2026-10-04\nE116,Sofia Petrova,Harbour Street,TIPS-NV,512.90,35.20,2026-09-28,2026-10-04\nE109,Isla Moreau,Harbour Street,TIPS-NV,465.32,22.70,2026-09-28,2026-10-04\nE108,Owen Clarke,Harbour Street,TIPS-NV,420.70,25.95,2026-09-28,2026-10-04\nE110,Ruby Chen,Harbour Street,TIPS-NV,386.85,35.63,2026-09-28,2026-10-04\nE117,Kofi Mensah,Harbour Street,TIPS-NV,381.76,37.30,2026-09-28,2026-10-04\nE113,Zara Hussain,Harbour Street,TIPS-NV,365.58,33.87,2026-09-28,2026-10-04\nE112,Felix Park,Harbour Street,TIPS-NV,358.06,32.67,2026-09-28,2026-10-04\nE115,Jin Watanabe,Harbour Street,TIPS-NV,352.78,40.03,2026-09-28,2026-10-04\nE111,Noah Ali,Harbour Street,TIPS-NV,264.13,30.25,2026-09-28,2026-10-04\nE114,Marco Delgado,Harbour Street,TIPS-NV,241.03,42.25,2026-09-28,2026-10-04\nE119,Ravi Patel,Harbour Street,TIPS-NV,185.91,35.00,2026-09-28,2026-10-04\nE120,Tomas Novak,Harbour Street,TIPS-NV,152.32,34.77,2026-09-28,2026-10-04\nE118,Ana Lima,Harbour Street,TIPS-NV,121.37,34.82,2026-09-28,2026-10-04\nE205,Leah Cohen,Lonsdale,TIPS-NV,528.27,34.22,2026-09-28,2026-10-04\nE204,Sam Tran,Lonsdale,TIPS-NV,480.19,33.58,2026-09-28,2026-10-04\nE206,Diego Ramos,Lonsdale,TIPS-NV,402.62,33.52,2026-09-28,2026-10-04\nE202,Eli Brooks,Lonsdale,TIPS-NV,336.59,32.57,2026-09-28,2026-10-04\nE207,Mei Lin,Lonsdale,TIPS-NV,314.27,37.17,2026-09-28,2026-10-04\nE203,Nina Fischer,Lonsdale,TIPS-NV,286.42,32.42,2026-09-28,2026-10-04\nE209,Ben Walsh,Lonsdale,TIPS-NV,205.84,37.78,2026-09-28,2026-10-04\nE208,Ahmed Farouk,Lonsdale,TIPS-NV,157.92,28.90,2026-09-28,2026-10-04\nE301,Jordan Lee,Oakridge food hall,TIPS-NV,444.80,30.42,2026-09-28,2026-10-04\nE304,Ivy Tremblay,Oakridge food hall,TIPS-NV,396.73,32.47,2026-09-28,2026-10-04\nE303,Kai Morgan,Oakridge food hall,TIPS-NV,345.21,35.93,2026-09-28,2026-10-04\nE305,Pedro Alves,Oakridge food hall,TIPS-NV,282.93,35.13,2026-09-28,2026-10-04\nE302,Amira Haddad,Oakridge food hall,TIPS-NV,269.99,34.75,2026-09-28,2026-10-04\nE204,Sam Tran,Oakridge food hall,TIPS-NV,72.00,5.52,2026-09-28,2026-10-04\nE402,Aiden Murphy,Langley,TIPS-NV,619.78,35.38,2026-09-28,2026-10-04\nE403,Fatima Noor,Langley,TIPS-NV,565.75,28.83,2026-09-28,2026-10-04\nE404,Lucas Silva,Langley,TIPS-NV,549.05,37.50,2026-09-28,2026-10-04\nE405,Emma Johansson,Langley,TIPS-NV,526.42,34.92,2026-09-28,2026-10-04\nE408,Victor Ortiz,Langley,TIPS-NV,230.44,38.72,2026-09-28,2026-10-04\nE406,Caleb Wright,Langley,TIPS-NV,200.87,14.93,2026-09-28,2026-10-04\nE409,Lina Haddad,Langley,TIPS-NV,180.46,35.13,2026-09-28,2026-10-04\nE407,Yuki Tanaka,Langley,TIPS-NV,152.65,20.50,2026-09-28,2026-10-04\nE410,George Baker,Langley,TIPS-NV,114.76,35.22,2026-09-28,2026-10-04\n"
+}

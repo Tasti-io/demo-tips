@@ -1,6 +1,11 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "tips", "runtimeExecutable": "node", "runtimeArgs": ["scripts/dev.mjs"], "port": 3060 }
+    {
+      "name": "tips",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3060
+    }
   ]
 }
