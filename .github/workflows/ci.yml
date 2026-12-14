@@ -57,11 +57,10 @@ jobs:
 
       # The shared fictional group (staff, rota, rooms, design tokens) is vendored into
       # src/harbour and src/ui/tokens.css. This fails if they no longer match the source.
-      # The ref flips to `main` once Tasti-io/harbour-data#1 merges.
       - uses: actions/checkout@v4
         with:
           repository: Tasti-io/harbour-data
-          ref: v2
+          ref: main
           path: harbour-data-src
 
       - uses: actions/setup-node@v4
